@@ -1,0 +1,1718 @@
+ACTION_IF GAME_IS ~bgee bg2ee eet~ THEN BEGIN
+INCLUDE "qin06mc/lib/_immutatable.tph"
+INCLUDE "qin06mc/lib/_always.tph"
+END
+
+
+
+COPY ~qin06mc\bam~ ~override~
+COPY ~qin06mc\cre~ ~override~
+COPY ~qin06mc\spl~ ~override~
+COPY ~qin06mc\eff~ ~override~
+COPY ~qin06mc\itm~ ~override~
+
+
+
+COPY_EXISTING ~spwi410.spl~ override
+LPF ADD_SPELL_EFFECT INT_VAR opcode = 321 target = 2 STR_VAR resource = ~q6mca1~ END
+LPF ADD_SPELL_EFFECT INT_VAR opcode = 321 target = 2 STR_VAR resource = ~q6mcc2~ END
+LPF ADD_SPELL_EFFECT INT_VAR opcode = 321 target = 2 STR_VAR resource = ~q6mcf2~ END
+LPF ALTER_SPELL_HEADER INT_VAR range=20 speed=1 END
+BUT_ONLY
+
+COPY_EXISTING ~sppr307.spl~ override
+LPF ADD_SPELL_EFFECT INT_VAR opcode = 321 target = 2 STR_VAR resource = ~q6mca1~ END
+LPF ADD_SPELL_EFFECT INT_VAR opcode = 321 target = 2 STR_VAR resource = ~q6mcc2~ END
+LPF ADD_SPELL_EFFECT INT_VAR opcode = 321 target = 2 STR_VAR resource = ~q6mcf2~ END
+LPF ALTER_SPELL_HEADER INT_VAR range=20 speed=1 END
+BUT_ONLY
+
+COPY_EXISTING ~sppr317.spl~ override
+LPF ADD_SPELL_EFFECT INT_VAR opcode = 321 target = 2 STR_VAR resource = ~q6mca2~ END
+LPF ADD_SPELL_EFFECT INT_VAR opcode = 321 target = 2 STR_VAR resource = ~q6mcg60~ END
+LPF ADD_SPELL_EFFECT INT_VAR opcode = 321 target = 2 STR_VAR resource = ~q6mcj4~ END
+LPF ALTER_SPELL_HEADER INT_VAR range=20 speed=1 END
+BUT_ONLY
+
+COPY_EXISTING ~sppr413.spl~ override
+LPF ADD_SPELL_EFFECT INT_VAR opcode = 321 target = 2 STR_VAR resource = ~q6mca4~ END
+LPF ADD_SPELL_EFFECT INT_VAR opcode = 321 target = 2 STR_VAR resource = ~q6mcc30~ END
+LPF ADD_SPELL_EFFECT INT_VAR opcode = 321 target = 2 STR_VAR resource = ~q6mcd2~ END
+LPF ADD_SPELL_EFFECT INT_VAR opcode = 321 target = 2 STR_VAR resource = ~q6mce30~ END
+LPF ADD_SPELL_EFFECT INT_VAR opcode = 321 target = 2 STR_VAR resource = ~q6mcf30~ END
+LPF ADD_SPELL_EFFECT INT_VAR opcode = 321 target = 2 STR_VAR resource = ~q6mcj5~ END
+LPF ALTER_SPELL_HEADER INT_VAR range=20 speed=1 END
+BUT_ONLY
+
+
+COPY_EXISTING ~sppr306.spl~ ~override~
+  LPF ALTER_EFFECT INT_VAR match_opcode=30 parameter2=1 END
+  LPF ALTER_EFFECT INT_VAR match_opcode=84 parameter2=1 END
+BUT_ONLY
+
+COPY_EXISTING ~sppr407.spl~ ~override~
+  LPF ALTER_EFFECT INT_VAR match_opcode=29 parameter2=1 END
+BUT_ONLY
+
+COPY_EXISTING ~sppr210.spl~ ~override~
+  LPF ALTER_EFFECT INT_VAR match_opcode=30 parameter2=0 END
+  LPF ALTER_EFFECT INT_VAR match_opcode=28 parameter2=0 END
+  LPF ALTER_EFFECT INT_VAR match_opcode=84 parameter2=0 END
+  LPF ALTER_EFFECT INT_VAR match_opcode=85 parameter2=0 END
+  LPF ADD_SPELL_EFFECT INT_VAR opcode=146 target=2 timing=1 parameter2=1 STR_VAR resource=~q6mc210~ END
+BUT_ONLY
+
+COPY_EXISTING ~spwi319.spl~ ~override~
+  LPF ALTER_EFFECT INT_VAR match_opcode=30 parameter2=1 END
+  LPF ALTER_EFFECT INT_VAR match_opcode=84 parameter2=1 END
+BUT_ONLY
+
+COPY_EXISTING ~spwi320.spl~ ~override~
+  LPF ALTER_EFFECT INT_VAR match_opcode=28 parameter2=1 END
+  LPF ALTER_EFFECT INT_VAR match_opcode=85 parameter2=1 END
+BUT_ONLY
+
+COPY_EXISTING ~spwi517.spl~ ~override~
+  LPF ALTER_EFFECT INT_VAR match_opcode=27 parameter2=1 END
+BUT_ONLY
+
+COPY_EXISTING ~spwi512.spl~ ~override~
+  LPF ALTER_EFFECT INT_VAR match_opcode=29 parameter2=1 END
+BUT_ONLY
+
+COPY_EXISTING ~spwi606.spl~ ~override~
+  LPF ALTER_EFFECT INT_VAR match_opcode=31 parameter2=1 END
+BUT_ONLY
+
+COPY_EXISTING ~SPWI702.spl~ ~override~
+  LPF ALTER_EFFECT INT_VAR match_opcode=28 parameter2=0 END
+  LPF ALTER_EFFECT INT_VAR match_opcode=29 parameter2=0 END
+  LPF ALTER_EFFECT INT_VAR match_opcode=30 parameter2=0 END
+  LPF ALTER_EFFECT INT_VAR match_opcode=84 parameter2=0 END
+  LPF ALTER_EFFECT INT_VAR match_opcode=85 parameter2=0 END
+  LPF ADD_SPELL_EFFECT INT_VAR opcode=146 target=2 timing=1 parameter2=1 STR_VAR resource=~q6mc702~ END
+BUT_ONLY
+
+COPY_EXISTING ~SPWI803.spl~ ~override~
+  LPF ALTER_EFFECT INT_VAR match_opcode=27 parameter2=0 END
+  LPF ALTER_EFFECT INT_VAR match_opcode=28 parameter2=0 END
+  LPF ALTER_EFFECT INT_VAR match_opcode=29 parameter2=0 END
+  LPF ALTER_EFFECT INT_VAR match_opcode=30 parameter2=0 END
+  LPF ALTER_EFFECT INT_VAR match_opcode=31 parameter2=0 END
+  LPF ALTER_EFFECT INT_VAR match_opcode=84 parameter2=0 END
+  LPF ALTER_EFFECT INT_VAR match_opcode=85 parameter2=0 END
+  LPF ADD_SPELL_EFFECT INT_VAR opcode=146 target=2 timing=1 parameter2=1 STR_VAR resource=~q6mc803~ END
+BUT_ONLY
+
+
+COPY_EXISTING ~sppr608.spl~ ~override~
+  LPF ALTER_EFFECT INT_VAR match_opcode=111 STR_VAR resource=~q6mcharm~ END
+BUT_ONLY
+
+
+
+/*COPY_EXISTING ~sppr713.spl~ ~override/q6mcspp7.spl~
+  LPF ALTER_SPELL_HEADER INT_VAR target=5 END
+  LPF ALTER_EFFECT INT_VAR match_target=2 target=3 END
+  LPF ADD_SPELL_EFFECT INT_VAR opcode=172 target=1 timing=1 STR_VAR resource=~sppr713~ END
+BUT_ONLY
+
+COPY_EXISTING ~sppr201.spl~ ~override/q6mcspr2.spl~
+  LPF ALTER_SPELL_HEADER INT_VAR target=5 END
+  LPF ALTER_EFFECT INT_VAR match_target=2 target=3 END
+BUT_ONLY
+
+COPY_EXISTING ~spwi812.spl~ ~override/Q6MCW812.spl~
+LPF ALTER_EFFECT INT_VAR match_opcode=12 STR_VAR savebonus="-4" END
+BUT_ONLY
+
+COPY_EXISTING ~spwi304.spl~ ~override/Q6MCW304.spl~
+LPF ALTER_EFFECT INT_VAR match_opcode=12 dicesize=10 END
+BUT_ONLY*/
+
+
+
+
+
+
+COPY_EXISTING ~spwi612.spl~ override
+LPF ADD_SPELL_EFFECT INT_VAR opcode=177 target=2 timing=1 parameter1=41 parameter2=7 STR_VAR resource=~q6mckil~ END
+BUT_ONLY
+
+COPY_EXISTING ~spwi404.spl~ override
+LPF ADD_SPELL_EFFECT INT_VAR opcode=177 target=2 timing=1 parameter1=42 parameter2=7 STR_VAR resource=~q6mcbli~ END
+LPF ADD_SPELL_EFFECT INT_VAR opcode=177 target=2 timing=1 parameter1=42 parameter2=7 STR_VAR resource=~q6mcbli0~ END
+BUT_ONLY
+
+COPY_EXISTING ~spwi503.spl~ override
+LPF ADD_SPELL_EFFECT INT_VAR opcode=177 target=2 timing=1 parameter1=42 parameter2=7 STR_VAR resource=~q6mcblw~ END
+BUT_ONLY
+
+
+
+COMPILE ~%MOD_FOLDER%/baf/q6mc_bos.baf~
+COMPILE ~%MOD_FOLDER%/baf/q6mc_lag.baf~
+COMPILE ~%MOD_FOLDER%/baf/q6mc_sun.baf~
+
+
+COMPILE ~%MOD_FOLDER%/dlg/q6mc_l.d~
+COPY ~%MOD_FOLDER%/cre/q6mc_l.cre~ ~override~
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=12 timing=9 END
+SAY NAME1 @89
+SAY NAME2 @90
+
+ACTION_IF GAME_IS ~eet bg2ee~ THEN BEGIN	
+	EXTEND_TOP ~AR1402.BCS~ ~%MOD_FOLDER%/baf/AR1402.baf~
+	
+END
+
+
+COMPILE ~%MOD_FOLDER%/dlg/q6mc_l0.d~
+COPY ~%MOD_FOLDER%/cre/q6mc_l0.cre~ ~override~
+SAY NAME1 @88
+SAY NAME2 @88
+
+ACTION_IF GAME_IS ~eet bg2ee~ THEN BEGIN	
+	EXTEND_TOP ~AR3000.BCS~ ~%MOD_FOLDER%/baf/AR3000.baf~
+	
+END
+
+
+COMPILE ~%MOD_FOLDER%/dlg/q6mc_l1.d~
+COPY ~%MOD_FOLDER%/cre/q6mc_l1.cre~ ~override~
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=12 timing=9 END
+SAY NAME1 @89
+SAY NAME2 @90
+
+COMPILE ~%MOD_FOLDER%/dlg/q6mc_l2.d~
+COPY ~%MOD_FOLDER%/cre/q6mc_l2.cre~ ~override~
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=12 timing=9 END
+SAY NAME1 @89
+SAY NAME2 @90
+
+COMPILE ~%MOD_FOLDER%/dlg/q6mc_l3.d~
+COPY ~%MOD_FOLDER%/cre/q6mc_l3.cre~ ~override~
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=12 timing=9 END
+SAY NAME1 @89
+SAY NAME2 @90
+
+COMPILE ~%MOD_FOLDER%/dlg/q6mc_l4.d~
+COPY ~%MOD_FOLDER%/cre/q6mc_l4.cre~ ~override~
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=12 timing=9 END
+SAY NAME1 @89
+SAY NAME2 @90
+
+COMPILE ~%MOD_FOLDER%/dlg/q6mc_l5.d~
+COPY ~%MOD_FOLDER%/cre/q6mc_l5.cre~ ~override~
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=12 timing=9 END
+SAY NAME1 @89
+SAY NAME2 @90
+
+COMPILE ~%MOD_FOLDER%/dlg/q6mc_l6.d~
+COPY ~%MOD_FOLDER%/cre/q6mc_l6.cre~ ~override~
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=12 timing=9 END
+SAY NAME1 @89
+SAY NAME2 @90
+
+COMPILE ~%MOD_FOLDER%/dlg/q6mc_l7.d~
+COPY ~%MOD_FOLDER%/cre/q6mc_l7.cre~ ~override~
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=12 timing=9 END
+SAY NAME1 @89
+SAY NAME2 @90
+
+COMPILE ~%MOD_FOLDER%/dlg/q6mc_l8.d~
+COPY ~%MOD_FOLDER%/cre/q6mc_l8.cre~ ~override~
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=12 timing=9 END
+SAY NAME1 @89
+SAY NAME2 @90
+
+COMPILE ~%MOD_FOLDER%/dlg/q6mc_l9.d~
+COPY ~%MOD_FOLDER%/cre/q6mc_l9.cre~ ~override~
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=12 timing=9 END
+SAY NAME1 @89
+SAY NAME2 @90
+
+COMPILE ~%MOD_FOLDER%/dlg/q6mc_l10.d~
+COMPILE ~%MOD_FOLDER%/dlg/q6mc_l11.d~
+COPY ~%MOD_FOLDER%/cre/q6mc_la.cre~ ~override~
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=0 parameter2=2 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=1 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=2 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=3 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=31 target=1 parameter1=75 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=310 target=1 parameter2=1 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=3 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=6 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=5 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=10 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=13 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=111 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=15 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=19 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=24 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=27 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=28 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=29 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=30 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=38 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=39 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=40 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=44 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=45 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=49 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=55 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=74 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=76 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=78 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=25 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=80 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=54 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=109 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=128 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=134 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=154 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=157 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=158 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=165 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=175 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=209 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=210 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=211 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=213 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=216 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=217 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=222 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=235 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=241 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=238 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=246 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=264 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=60 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=135 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=53 timing=9 END
+SAY NAME1 @89
+SAY NAME2 @90
+
+
+
+COPY ~qin06mc/cre/q6mc_a.cre~      ~override~
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=0 parameter2=2 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=1 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=2 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=3 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=31 target=1 parameter1=75 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=310 target=1 parameter2=1 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=3 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=6 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=5 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=10 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=13 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=111 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=15 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=19 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=24 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=27 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=28 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=29 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=30 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=38 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=39 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=40 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=44 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=45 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=49 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=55 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=74 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=76 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=78 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=25 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=80 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=54 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=109 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=128 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=134 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=154 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=157 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=158 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=165 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=175 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=209 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=210 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=211 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=213 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=216 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=217 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=222 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=235 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=241 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=238 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=246 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=264 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=60 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=135 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=53 timing=9 END
+SAY NAME1 @91
+SAY NAME2 @92
+
+COPY ~qin06mc/cre/q6mc_b.cre~      ~override~
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=0 parameter2=2 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=1 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=2 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=3 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=31 target=1 parameter1=75 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=310 target=1 parameter2=1 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=3 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=6 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=5 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=10 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=13 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=111 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=15 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=19 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=24 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=27 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=28 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=29 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=30 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=38 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=39 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=40 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=44 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=45 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=49 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=55 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=74 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=76 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=78 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=25 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=80 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=54 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=109 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=128 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=134 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=154 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=157 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=158 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=165 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=175 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=209 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=210 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=211 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=213 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=216 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=217 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=222 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=235 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=241 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=238 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=246 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=264 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=60 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=135 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=53 timing=9 END
+SAY NAME1 @93
+SAY NAME2 @94
+
+COPY ~qin06mc/cre/q6mc_c.cre~      ~override~
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=0 parameter2=2 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=1 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=2 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=3 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=31 target=1 parameter1=75 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=310 target=1 parameter2=1 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=3 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=6 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=5 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=10 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=13 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=111 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=15 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=19 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=24 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=27 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=28 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=29 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=30 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=38 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=39 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=40 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=44 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=45 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=49 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=55 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=74 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=76 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=78 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=25 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=80 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=54 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=109 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=128 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=134 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=154 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=157 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=158 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=165 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=175 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=209 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=210 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=211 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=213 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=216 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=217 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=222 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=235 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=241 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=238 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=246 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=264 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=60 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=135 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=53 timing=9 END
+SAY NAME1 @95
+SAY NAME2 @96
+
+COPY ~qin06mc/cre/q6mc_d.cre~      ~override~
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=0 parameter2=2 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=1 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=2 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=3 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=31 target=1 parameter1=75 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=310 target=1 parameter2=1 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=3 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=6 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=5 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=10 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=13 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=111 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=15 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=19 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=24 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=27 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=28 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=29 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=30 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=38 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=39 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=40 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=44 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=45 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=49 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=55 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=74 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=76 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=78 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=25 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=80 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=54 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=109 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=128 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=134 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=154 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=157 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=158 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=165 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=175 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=209 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=210 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=211 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=213 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=216 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=217 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=222 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=235 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=241 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=238 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=246 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=264 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=60 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=135 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=53 timing=9 END
+SAY NAME1 @97
+SAY NAME2 @98
+
+COPY ~qin06mc/cre/q6mc_da.cre~      ~override~
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=0 parameter2=2 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=1 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=2 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=3 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=31 target=1 parameter1=75 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=310 target=1 parameter2=1 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=3 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=6 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=5 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=10 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=13 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=111 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=15 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=19 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=24 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=27 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=28 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=29 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=30 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=38 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=39 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=40 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=44 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=45 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=49 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=55 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=74 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=76 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=78 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=25 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=80 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=54 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=109 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=128 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=134 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=154 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=157 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=158 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=165 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=175 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=209 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=210 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=211 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=213 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=216 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=217 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=222 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=235 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=241 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=238 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=246 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=264 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=60 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=135 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=53 timing=9 END
+SAY NAME1 @111
+SAY NAME2 @111
+
+COPY ~qin06mc/cre/q6mc_e.cre~      ~override~
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=0 parameter2=2 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=1 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=2 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=3 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=31 target=1 parameter1=75 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=310 target=1 parameter2=1 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=3 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=6 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=5 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=10 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=13 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=111 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=15 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=19 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=24 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=27 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=28 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=29 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=30 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=38 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=39 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=40 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=44 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=45 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=49 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=55 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=74 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=76 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=78 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=25 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=80 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=54 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=109 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=128 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=134 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=154 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=157 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=158 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=175 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=209 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=210 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=211 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=213 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=216 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=217 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=222 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=235 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=241 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=238 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=246 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=264 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=60 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=135 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=53 timing=9 END
+SAY NAME1 @99
+SAY NAME2 @100
+
+COPY ~qin06mc/cre/q6mc_f.cre~      ~override~
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=0 parameter2=2 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=1 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=2 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=3 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=31 target=1 parameter1=75 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=310 target=1 parameter2=1 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=3 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=6 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=5 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=10 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=13 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=111 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=15 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=19 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=24 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=27 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=28 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=29 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=30 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=38 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=39 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=40 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=44 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=45 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=49 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=55 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=74 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=76 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=78 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=25 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=80 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=54 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=109 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=128 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=134 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=154 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=157 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=158 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=165 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=175 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=209 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=210 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=211 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=213 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=216 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=217 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=222 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=235 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=241 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=238 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=246 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=264 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=60 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=135 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=53 timing=9 END
+SAY NAME1 @101
+SAY NAME2 @102
+
+COPY ~qin06mc/cre/q6mc_g.cre~      ~override~
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=0 parameter2=2 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=1 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=2 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=3 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=31 target=1 parameter1=75 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=310 target=1 parameter2=1 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=3 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=6 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=5 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=10 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=13 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=111 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=15 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=19 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=24 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=27 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=28 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=29 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=30 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=38 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=39 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=40 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=44 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=45 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=49 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=55 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=74 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=76 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=78 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=25 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=80 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=54 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=109 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=128 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=134 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=154 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=157 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=158 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=165 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=175 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=209 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=210 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=211 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=213 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=216 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=217 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=222 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=235 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=241 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=238 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=246 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=264 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=60 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=135 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=53 timing=9 END
+SAY NAME1 @103
+SAY NAME2 @104
+
+COPY ~qin06mc/cre/q6mc_ga.cre~      ~override~
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=0 parameter2=2 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=1 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=2 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=3 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=31 target=1 parameter1=75 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=310 target=1 parameter2=1 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=3 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=6 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=5 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=10 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=13 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=111 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=15 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=19 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=24 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=27 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=28 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=29 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=30 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=38 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=39 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=40 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=44 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=45 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=49 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=55 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=74 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=76 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=78 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=25 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=80 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=54 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=109 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=128 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=134 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=154 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=157 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=158 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=165 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=175 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=209 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=210 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=211 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=213 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=216 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=217 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=222 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=235 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=241 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=238 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=246 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=264 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=60 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=135 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=53 timing=9 END
+SAY NAME1 @112
+SAY NAME2 @112
+
+COPY ~qin06mc/cre/q6mc_gb.cre~      ~override~
+SAY NAME1 @113
+SAY NAME2 @113
+
+COPY ~qin06mc/cre/q6mc_h.cre~      ~override~
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=0 parameter2=2 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=1 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=2 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=3 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=31 target=1 parameter1=75 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=310 target=1 parameter2=1 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=3 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=6 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=5 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=10 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=13 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=111 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=15 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=19 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=24 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=27 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=28 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=29 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=30 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=38 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=39 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=40 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=44 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=45 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=49 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=55 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=74 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=76 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=78 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=25 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=80 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=54 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=109 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=128 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=134 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=154 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=157 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=158 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=165 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=175 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=209 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=210 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=211 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=213 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=216 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=217 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=222 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=235 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=241 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=238 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=246 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=264 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=60 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=135 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=53 timing=9 END
+SAY NAME1 @105
+SAY NAME2 @106
+
+COPY ~qin06mc/cre/q6mc_j.cre~      ~override~
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=0 parameter2=2 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=1 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=2 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=3 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=31 target=1 parameter1=75 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=310 target=1 parameter2=1 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=3 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=6 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=5 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=10 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=13 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=111 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=15 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=19 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=24 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=27 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=28 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=29 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=30 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=38 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=39 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=40 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=44 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=45 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=49 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=55 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=74 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=76 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=78 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=25 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=80 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=54 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=109 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=128 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=134 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=154 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=157 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=158 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=165 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=175 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=209 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=210 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=211 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=213 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=216 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=217 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=222 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=235 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=241 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=238 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=246 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=264 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=60 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=135 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=53 timing=9 END
+SAY NAME1 @107
+SAY NAME2 @108
+
+COPY ~qin06mc/cre/q6mc_ja.cre~      ~override~
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=0 parameter2=2 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=1 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=2 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=3 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=31 target=1 parameter1=75 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=310 target=1 parameter2=1 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=3 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=6 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=5 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=10 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=13 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=111 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=15 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=19 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=24 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=27 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=28 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=29 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=30 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=38 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=39 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=40 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=44 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=45 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=49 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=55 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=74 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=76 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=78 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=25 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=80 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=54 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=109 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=128 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=134 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=154 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=157 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=158 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=165 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=175 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=209 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=210 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=211 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=216 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=217 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=222 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=235 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=241 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=238 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=246 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=264 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=60 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=135 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=53 timing=9 END
+SAY NAME1 @114
+SAY NAME2 @114
+
+COPY ~qin06mc/cre/q6mc_jb.cre~      ~override~
+
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=0 parameter2=2 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=1 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=2 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=3 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=31 target=1 parameter1=75 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=310 target=1 parameter2=1 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=3 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=6 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=5 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=10 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=13 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=111 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=15 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=19 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=24 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=27 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=28 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=29 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=30 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=38 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=39 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=40 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=44 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=45 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=49 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=55 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=74 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=76 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=78 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=25 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=80 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=54 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=109 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=128 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=134 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=154 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=157 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=158 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=165 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=175 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=209 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=210 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=211 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=216 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=217 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=222 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=235 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=241 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=238 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=246 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=264 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=60 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=135 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=53 timing=9 END
+SAY NAME1 @115
+SAY NAME2 @115
+
+COPY ~qin06mc/cre/q6mc_jc.cre~      ~override~
+SAY NAME1 @116
+SAY NAME2 @116
+
+COPY ~qin06mc/cre/q6mc_k.cre~      ~override~
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=0 parameter2=2 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=1 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=2 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=3 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=31 target=1 parameter1=75 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=310 target=1 parameter2=1 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=3 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=6 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=5 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=10 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=13 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=111 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=15 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=19 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=24 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=27 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=28 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=29 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=30 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=38 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=39 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=40 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=44 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=45 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=49 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=55 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=74 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=76 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=78 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=25 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=80 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=54 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=109 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=128 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=134 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=154 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=157 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=158 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=175 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=209 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=210 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=211 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=213 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=216 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=217 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=222 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=235 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=241 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=238 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=246 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=264 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=60 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=135 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=53 timing=9 END
+SAY NAME1 @109
+SAY NAME2 @110
+
+COPY ~qin06mc/cre/q6mc_ka.cre~      ~override~
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=0 parameter2=2 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=1 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=2 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=120 target=1 parameter1=3 parameter2=0 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=31 target=1 parameter1=75 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=310 target=1 parameter2=1 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=3 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=6 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=5 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=10 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=13 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=111 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=15 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=19 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=24 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=27 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=28 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=29 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=30 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=38 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=39 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=40 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=44 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=45 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=49 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=55 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=74 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=76 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=78 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=25 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=80 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=54 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=109 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=128 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=134 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=154 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=157 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=158 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=175 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=209 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=210 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=211 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=213 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=216 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=217 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=222 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=235 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=241 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=238 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=246 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=264 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=60 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=185 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=135 timing=9 END
+LPF ADD_CRE_EFFECT INT_VAR opcode=101 target=1 parameter2=53 timing=9 END
+SAY NAME1 @117
+SAY NAME2 @117
+
+COPY ~qin06mc/cre/q6mc_kb.cre~      ~override~
+SAY NAME1 @118
+SAY NAME2 @118
+
+COPY ~qin06mc/cre/q6mc_l1a.cre~      ~override~
+SAY NAME1 @119
+SAY NAME2 @119
+
+
+
+
+COPY ~qin06mc/spl/q6mc01.spl~      ~override~
+LPF ADD_SPELL_EFFECT INT_VAR opcode = 177 target = 5 timing=1 parameter1=6  parameter2=7 STR_VAR resource = ~DESTSELF~ END
+
+COPY ~qin06mc/spl/q6mcspr7.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@133) END
+SAY NAME1 @120
+SAY UNIDENTIFIED_DESC @121
+
+COPY ~qin06mc/spl/q6mcspp7.spl~      ~override~
+SAY NAME1 @122
+SAY UNIDENTIFIED_DESC @123
+
+COPY ~qin06mc/spl/q6mcspr2.spl~      ~override~
+SAY NAME1 @128
+SAY UNIDENTIFIED_DESC @129
+
+COPY ~qin06mc/spl/q6mcsw8.spl~      ~override~
+SAY NAME1 @124
+SAY UNIDENTIFIED_DESC @125
+
+COPY ~qin06mc/spl/q6mcsw8d.spl~      ~override~
+SAY NAME1 @134
+
+COPY ~qin06mc/spl/q6mcw304.spl~      ~override~
+SAY NAME1 @130
+SAY UNIDENTIFIED_DESC @131
+
+COPY ~qin06mc/spl/q6mcw812.spl~      ~override~
+SAY NAME1 @126
+SAY UNIDENTIFIED_DESC @127
+
+
+COPY ~qin06mc/spl/q6mca1.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@141) END
+SAY NAME1 @140
+
+COPY ~qin06mc/spl/q6mca2.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@143) END
+SAY NAME1 @142
+
+COPY ~qin06mc/spl/q6mca3.spl~      ~override~
+SAY NAME1 @144
+
+COPY ~qin06mc/spl/q6mca4.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@145) END
+SAY NAME1 @153
+
+
+COPY ~qin06mc/spl/q6mcb6.spl~      ~override~
+SAY NAME1 @146
+
+COPY ~qin06mc/spl/q6mcb3.spl~      ~override~
+SAY NAME1 @147
+
+COPY ~qin06mc/spl/q6mcb2.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@132) END
+
+COPY ~qin06mc/spl/q6mcb2a.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@132) END
+
+COPY ~qin06mc/spl/q6mcb2b.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@132) END
+
+COPY ~qin06mc/spl/q6mcb5a.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@132) END
+SAY NAME1 @148
+
+COPY ~qin06mc/spl/q6mcb5b.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@132) END
+SAY NAME1 @149
+
+COPY ~qin06mc/spl/q6mcc1.spl~      ~override~
+SAY NAME1 @150
+
+COPY ~qin06mc/spl/q6mcc2.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@141) END
+SAY NAME1 @151
+
+COPY ~qin06mc/spl/q6mcc30.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@145) END
+SAY NAME1 @152
+
+
+COPY ~qin06mc/spl/q6mcc50.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@154) END
+
+COPY ~qin06mc/spl/q6mcc60.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@155) END
+
+COPY ~qin06mc/spl/q6mcc70.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@156) END
+
+COPY ~qin06mc/spl/q6mcc80.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@157) END
+
+COPY ~qin06mc/spl/q6mcc90.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@158) END
+
+
+COPY ~qin06mc/spl/q6mcd1.spl~      ~override~
+SAY NAME1 @159
+
+COPY ~qin06mc/spl/q6mcd2.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@145) END
+SAY NAME1 @160
+
+
+COPY ~qin06mc/spl/q6mcd3.spl~      ~override~
+SAY NAME1 @161
+
+COPY ~qin06mc/spl/q6mcd4.spl~      ~override~
+SAY NAME1 @162
+
+COPY ~qin06mc/spl/q6mcd50.spl~      ~override~
+SAY NAME1 @163
+
+COPY ~qin06mc/spl/q6mcd6.spl~      ~override~
+SAY NAME1 @164
+
+COPY ~qin06mc/spl/q6mcd7.spl~      ~override~
+SAY NAME1 @165
+
+
+COPY ~qin06mc/spl/q6mce10.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@166) END
+
+COPY ~qin06mc/spl/q6mce2.spl~      ~override~
+SAY NAME1 @167
+
+COPY ~qin06mc/spl/q6mce3.spl~      ~override~
+SAY NAME1 @168
+
+COPY ~qin06mc/spl/q6mce30.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@145) END
+
+
+COPY ~qin06mc/spl/q6mcf1.spl~      ~override~
+SAY NAME1 @169
+
+COPY ~qin06mc/spl/q6mcf2.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@141) END
+SAY NAME1 @170
+
+COPY ~qin06mc/spl/q6mcf3.spl~      ~override~
+SAY NAME1 @171
+
+COPY ~qin06mc/spl/q6mcf30.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@145) END
+
+COPY ~qin06mc/spl/q6mcf5.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@132) END
+SAY NAME1 @172
+
+
+COPY ~qin06mc/spl/q6mcg2.spl~      ~override~
+SAY NAME1 @173
+
+COPY ~qin06mc/spl/q6mcg4.spl~      ~override~
+SAY NAME1 @174
+
+COPY ~qin06mc/spl/q6mcg5.spl~      ~override~
+SAY NAME1 @175
+
+COPY ~qin06mc/spl/q6mcg60.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@143) END
+SAY NAME1 @176
+
+COPY ~qin06mc/spl/q6mcg8.spl~      ~override~
+SAY NAME1 @177
+
+COPY ~qin06mc/spl/q6mcg9.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@178) END
+
+
+COPY ~qin06mc/spl/q6mch2.spl~      ~override~
+SAY NAME1 @179
+
+COPY ~qin06mc/spl/q6mch3.spl~      ~override~
+SAY NAME1 @180
+
+COPY ~qin06mc/spl/q6mch41.spl~      ~override~
+SAY NAME1 @181
+
+COPY ~qin06mc/spl/q6mch20.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@132) END
+
+COPY ~qin06mc/spl/q6mch30.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@132) END
+
+
+COPY ~qin06mc/spl/q6mcj2.spl~      ~override~
+SAY NAME1 @182
+
+COPY ~qin06mc/spl/q6mcj3.spl~      ~override~
+SAY NAME1 @183
+
+COPY ~qin06mc/spl/q6mcj4.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@143) END
+SAY NAME1 @184
+
+COPY ~qin06mc/spl/q6mcj5.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@145) END
+SAY NAME1 @185
+
+COPY ~qin06mc/spl/q6mcj6.spl~      ~override~
+SAY NAME1 @186
+
+COPY ~qin06mc/spl/q6mcj7.spl~      ~override~
+SAY NAME1 @187
+
+COPY ~qin06mc/spl/q6mcj8.spl~      ~override~
+SAY NAME1 @188
+
+COPY ~qin06mc/spl/q6mcj9a.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@189) END
+
+
+COPY ~qin06mc/spl/q6mck1.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@303) END
+SAY NAME1 @190
+
+COPY ~qin06mc/spl/q6mck1a.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@304) END
+
+COPY ~qin06mc/spl/q6mck41a.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@301) END
+
+COPY ~qin06mc/spl/q6mck41b.spl~      ~override~
+SAY NAME1 @192
+
+COPY ~qin06mc/spl/q6mck42a.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@301) END
+
+COPY ~qin06mc/spl/q6mck42b.spl~      ~override~
+SAY NAME1 @192
+
+COPY ~qin06mc/spl/q6mck5.spl~      ~override~
+SAY NAME1 @193
+
+COPY ~qin06mc/spl/q6mck6.spl~      ~override~
+SAY NAME1 @194
+
+COPY ~qin06mc/spl/q6mck6b.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@195) END
+
+COPY ~qin06mc/spl/q6mck7.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@302) END
+
+COPY ~qin06mc/spl/q6mck71.spl~      ~override~
+SAY NAME1 @196
+
+COPY ~qin06mc/spl/q6mcl1.spl~      ~override~
+LPF ALTER_EFFECT INT_VAR match_opcode=139 parameter1= RESOLVE_STR_REF (@305) END
+
+COPY ~qin06mc/spl/q6mcl1b.spl~      ~override~
+SAY NAME1 @194
+
+
+COPY ~qin06mc/itm/q6mc_i10.itm~      ~override~
+SAY NAME2 @275
+SAY DESC @276
+
+COPY ~qin06mc/itm/q6mc_i20.itm~      ~override~
+SAY NAME2 @277
+SAY DESC @278
+
+COPY ~qin06mc/itm/q6mc_i30.itm~      ~override~
+SAY NAME2 @279
+SAY DESC @280
+
+COPY ~qin06mc/itm/q6mc_i1.itm~      ~override~
+SAY NAME2 @197
+SAY DESC @198
+
+COPY ~qin06mc/itm/q6mc_i2.itm~      ~override~
+SAY NAME2 @199
+SAY DESC @200
+
+COPY ~qin06mc/itm/q6mc_i3.itm~      ~override~
+SAY NAME2 @201
+SAY DESC @202
+
+COPY ~qin06mc/itm/q6mc_i4.itm~      ~override~
+SAY NAME2 @203
+SAY DESC @204
+
+COPY ~qin06mc/itm/q6mc_i40.itm~      ~override~
+SAY NAME2 @284
+SAY DESC @285
+
+COPY ~qin06mc/itm/q6mc_i5.itm~      ~override~
+SAY NAME2 @205
+SAY DESC @206
+
+COPY ~qin06mc/itm/q6mc_i6.itm~      ~override~
+SAY NAME2 @207
+SAY DESC @208
+
+COPY ~qin06mc/itm/q6mc_i60.itm~      ~override~
+SAY NAME2 @207
+SAY DESC @281
+
+COPY ~qin06mc/itm/q6mc_i7.itm~      ~override~
+SAY NAME2 @209
+SAY DESC @210
+
+COPY ~qin06mc/itm/q6mc_i8.itm~      ~override~
+SAY NAME2 @211
+SAY DESC @212
+
+COPY ~qin06mc/itm/q6mc_i9.itm~      ~override~
+SAY NAME2 @215
+SAY DESC @216
+
+COPY ~qin06mc/itm/q6mc_i91.itm~      ~override~
+SAY NAME2 @213
+SAY DESC @214
+
+COPY ~qin06mc/itm/q6mc_i92.itm~      ~override~
+SAY NAME2 @213
+SAY DESC @282
+
+COPY ~qin06mc/itm/q6mc_ia.itm~      ~override~
+SAY NAME2 @221
+SAY DESC @222
+
+COPY ~qin06mc/itm/q6mc_ia1.itm~      ~override~
+SAY NAME2 @217
+SAY DESC @218
+
+COPY ~qin06mc/itm/q6mc_ia2.itm~      ~override~
+SAY NAME2 @217
+SAY DESC @283
+
+COPY ~qin06mc/itm/q6mc_ia3.itm~      ~override~
+SAY NAME2 @219
+SAY DESC @220
+
+COPY ~qin06mc/itm/q6mc_ib.itm~      ~override~
+SAY NAME2 @223
+SAY DESC @224
+
+COPY ~qin06mc/itm/q6mc_ic.itm~      ~override~
+SAY NAME2 @292
+SAY DESC @293
+
+COPY ~qin06mc/itm/q6mc_id.itm~      ~override~
+SAY NAME2 @299
+SAY DESC @300
+
+COPY ~qin06mc/itm/q6mc_t1.itm~      ~override~
+SAY NAME2 @225
+SAY DESC @226
+
+COPY ~qin06mc/itm/q6mc_t2.itm~      ~override~
+SAY NAME2 @227
+SAY DESC @228
+
+COPY ~qin06mc/itm/q6mc_t3.itm~      ~override~
+SAY NAME2 @229
+SAY DESC @230
+
+COPY ~qin06mc/itm/q6mc_t4.itm~      ~override~
+SAY NAME2 @231
+SAY DESC @232
+
+COPY ~qin06mc/itm/q6mc_t5.itm~      ~override~
+SAY NAME2 @233
+SAY DESC @234
+
+COPY ~qin06mc/itm/q6mc_tf1.itm~      ~override~
+SAY NAME2 @235
+SAY DESC @236
+
+COPY ~qin06mc/itm/q6mc_tf2.itm~      ~override~
+SAY NAME2 @237
+SAY DESC @238
+
+COPY ~qin06mc/itm/q6mc_tf3.itm~      ~override~
+SAY NAME2 @239
+SAY DESC @240
+
+COPY ~qin06mc/itm/q6mc_tf4.itm~      ~override~
+SAY NAME2 @241
+SAY DESC @242
+
+COPY ~qin06mc/itm/q6mc_tf5.itm~      ~override~
+SAY NAME2 @243
+SAY DESC @244
+
+COPY ~qin06mc/itm/q6mc_tt1.itm~      ~override~
+SAY NAME2 @245
+SAY DESC @246
+
+COPY ~qin06mc/itm/q6mc_tt2.itm~      ~override~
+SAY NAME2 @247
+SAY DESC @248
+
+COPY ~qin06mc/itm/q6mc_tt3.itm~      ~override~
+SAY NAME2 @249
+SAY DESC @250
+
+COPY ~qin06mc/itm/q6mc_tt4.itm~      ~override~
+SAY NAME2 @251
+SAY DESC @252
+
+COPY ~qin06mc/itm/q6mc_tt5.itm~      ~override~
+SAY NAME2 @253
+SAY DESC @254
+
+COPY ~qin06mc/itm/q6mc_td1.itm~      ~override~
+SAY NAME2 @255
+SAY DESC @256
+
+COPY ~qin06mc/itm/q6mc_td2.itm~      ~override~
+SAY NAME2 @257
+SAY DESC @258
+
+COPY ~qin06mc/itm/q6mc_td3.itm~      ~override~
+SAY NAME2 @259
+SAY DESC @260
+
+COPY ~qin06mc/itm/q6mc_td4.itm~      ~override~
+SAY NAME2 @261
+SAY DESC @262
+
+COPY ~qin06mc/itm/q6mc_td5.itm~      ~override~
+SAY NAME2 @263
+SAY DESC @264
+
+COPY ~qin06mc/itm/q6mc_tm1.itm~      ~override~
+SAY NAME2 @265
+SAY DESC @266
+
+COPY ~qin06mc/itm/q6mc_tm2.itm~      ~override~
+SAY NAME2 @267
+SAY DESC @268
+
+COPY ~qin06mc/itm/q6mc_tm3.itm~      ~override~
+SAY NAME2 @269
+SAY DESC @270
+
+COPY ~qin06mc/itm/q6mc_tm4.itm~      ~override~
+SAY NAME2 @271
+SAY DESC @272
+
+COPY ~qin06mc/itm/q6mc_tm5.itm~      ~override~
+SAY NAME2 @273
+SAY DESC @274
+
+
+COPY_EXISTING ~boot01.itm~ override
+ LPF DELETE_EFFECT INT_VAR match_opcode = 126 END
+ LPF DELETE_EFFECT INT_VAR match_opcode = 142 END
+ LPF ADD_ITEM_EQEFFECT INT_VAR opcode = 16 target = 1 timing = 2 END
+BUT_ONLY
+
+COPY_EXISTING ~bootdriz.itm~ override
+ LPF DELETE_EFFECT INT_VAR match_opcode = 126 END
+ LPF DELETE_EFFECT INT_VAR match_opcode = 142 END
+ LPF ADD_ITEM_EQEFFECT INT_VAR opcode = 16 target = 1 timing = 2 END
+BUT_ONLY
+
+COPY_EXISTING ~dasboot.itm~ override
+ LPF DELETE_EFFECT INT_VAR match_opcode = 126 END
+ LPF DELETE_EFFECT INT_VAR match_opcode = 142 END
+ LPF ADD_ITEM_EQEFFECT INT_VAR opcode = 16 target = 1 timing = 2 END
+BUT_ONLY
+
+COPY_EXISTING ~move7.itm~ override
+ LPF DELETE_EFFECT INT_VAR match_opcode = 126 END
+ LPF DELETE_EFFECT INT_VAR match_opcode = 142 END
+ LPF ADD_ITEM_EQEFFECT INT_VAR opcode = 16 target = 1 timing = 2 END
+BUT_ONLY
+
+COPY_EXISTING ~trollboo.itm~ override
+ LPF DELETE_EFFECT INT_VAR match_opcode = 126 END
+ LPF DELETE_EFFECT INT_VAR match_opcode = 142 END
+ LPF ADD_ITEM_EQEFFECT INT_VAR opcode = 16 target = 1 timing = 2 END
+BUT_ONLY
+
+
+COPY_EXISTING ~waflail.itm~ override
+  LPF ADD_ITEM_EQEFFECT INT_VAR opcode = 344 target = 1 timing = 2 parameter1 = 169 parameter2 = 4 special = 4 END
+  LPF ADD_ITEM_EQEFFECT INT_VAR opcode = 344 target = 1 timing = 2 parameter1 = 145 parameter2 = 4 special = 4 END
+  LPF ADD_ITEM_EQEFFECT INT_VAR opcode = 344 target = 1 timing = 2 parameter1 = 154 parameter2 = 4 special = 4 END
+  LPF ADD_ITEM_EQEFFECT INT_VAR opcode = 344 target = 1 timing = 2 parameter1 = 199 parameter2 = 4 special = 4 END
+  LPF ADD_ITEM_EQEFFECT INT_VAR opcode = 344 target = 1 timing = 2 parameter1 = 4 parameter2 = 4 special = 4 END
+BUT_ONLY

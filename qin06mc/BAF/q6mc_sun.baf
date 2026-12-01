@@ -1,0 +1,35 @@
+
+IF
+    HPPercentLT(Myself,50)
+    Global("q6mc_l10_end","GLOBAL",0)
+THEN
+    RESPONSE #100
+        SetGlobal("q6mc_l10_end","GLOBAL",1)
+        StartDialog("q6mc_l11",player1)
+END
+
+
+IF
+    AttackedBy([GOODCUTOFF],DEFAULT)
+    Allegiance(Myself,NEUTRAL)
+THEN
+    RESPONSE #100
+        Enemy()
+END
+
+IF
+    See(NearestEnemyOf(Myself))
+THEN
+    RESPONSE #100
+        AttackReevaluate(NearestEnemyOf(Myself),30)
+END
+
+IF
+    AttackedBy([ANYONE],DEFAULT)
+THEN
+    RESPONSE #100
+        Attack(LastAttackerOf(Myself))
+END
+
+
+

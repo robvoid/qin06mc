@@ -1,0 +1,44 @@
+
+IF
+    GlobalTimerExpired("q6mc_bosstime","GLOBAL")
+THEN
+    RESPONSE #100
+        DestroySelf()
+END
+
+
+IF
+    !See(NearestEnemyOf(Myself))
+    Global("q6mc_seekill","GLOBAL",0)
+THEN
+    RESPONSE #100
+        SetGlobal("q6mc_seekill","GLOBAL",1)
+        ActionOverride(Myself,ForceSpellRES("q6mc_see",Player1))
+END
+
+
+
+
+IF
+    AttackedBy([GOODCUTOFF],DEFAULT)
+    Allegiance(Myself,NEUTRAL)
+THEN
+    RESPONSE #100
+        Enemy()
+END
+
+IF
+    See(NearestEnemyOf(Myself))
+THEN
+    RESPONSE #100
+        AttackReevaluate(NearestEnemyOf(Myself),30)
+END
+
+IF
+    AttackedBy([ANYONE],DEFAULT)
+THEN
+    RESPONSE #100
+        Attack(LastAttackerOf(Myself))
+END
+
+

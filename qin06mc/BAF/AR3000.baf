@@ -1,0 +1,7 @@
+IF
+	Global("q6mc_l0","MYAREA",0)
+THEN
+	RESPONSE #100
+		CreateCreature("q6mc_l0",[2000.650],0)
+		SetGlobal("q6mc_l0","MYAREA",1)
+END

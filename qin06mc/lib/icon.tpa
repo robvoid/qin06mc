@@ -1,0 +1,80 @@
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@135) STR_VAR bam_file=q6mcsw8d RET d1=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@136) STR_VAR bam_file=q6mcdbf1 RET d2=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@137) STR_VAR bam_file=q6mcdbf2 RET d3=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@138) STR_VAR bam_file=q6mcdbf3 RET d4=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@139) STR_VAR bam_file=q6mc00d RET d5=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@124) STR_VAR bam_file=q6mcsw8d RET d6=icon END
+
+
+
+COPY_EXISTING ~q6mcsw8.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d6 END
+BUT_ONLY
+
+COPY_EXISTING ~q6mcsw8e.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d1 END
+BUT_ONLY
+
+COPY_EXISTING ~q6mc00.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d5 END
+BUT_ONLY
+
+
+COPY_EXISTING ~q6mca1.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d2 END
+BUT_ONLY
+
+COPY_EXISTING ~q6mcc2.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d2 END
+BUT_ONLY
+
+COPY_EXISTING ~q6mcf2.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d2 END
+BUT_ONLY
+
+
+COPY_EXISTING ~q6mca2.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d3 END
+BUT_ONLY
+
+COPY_EXISTING ~q6mcg60.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d3 END
+BUT_ONLY
+
+COPY_EXISTING ~q6mcj4.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d3 END
+BUT_ONLY
+
+
+COPY_EXISTING ~q6mca4.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d4 END
+BUT_ONLY
+
+COPY_EXISTING ~q6mcc30.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d4 END
+BUT_ONLY
+
+COPY_EXISTING ~q6mcd2.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d4 END
+BUT_ONLY
+
+COPY_EXISTING ~q6mce30.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d4 END
+BUT_ONLY
+
+COPY_EXISTING ~q6mcj5.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d4 END
+BUT_ONLY
+
+COPY_EXISTING ~q6mcf30.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d4 END
+BUT_ONLY
+
+
+
+
+
+
+
+
+
