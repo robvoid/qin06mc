@@ -12,6 +12,21 @@ COPY ~qin06mc\eff~ ~override~
 COPY ~qin06mc\itm~ ~override~
 
 
+/* Improved Anvil compatibility ------------------------------------------
+   IA v7.0 ships its own versions of the spells patched below. For the
+   resistance spells the values we would write are already there:
+     SPPR306 / SPPR407 / SPWI512  -> resistance mode already "set"
+     SPPR210 / SPWI702 / SPWI803  -> resistance mode already "increment"
+   With IA installed those calls would only rewrite identical effect values,
+   so they are skipped. Everything else (added opcode 146 effects, dispels,
+   headers) is still applied. */
+ACTION_IF MOD_IS_INSTALLED ~improvedanvil/setup-improvedanvil.tp2~ ~0~ THEN BEGIN
+  OUTER_SET q6mc_ia = 1
+END ELSE BEGIN
+  OUTER_SET q6mc_ia = 0
+END
+
+
 
 COPY_EXISTING ~spwi410.spl~ override
 LPF ADD_SPELL_EFFECT INT_VAR opcode = 321 target = 2 STR_VAR resource = ~q6mca1~ END
@@ -45,20 +60,26 @@ LPF ALTER_SPELL_HEADER INT_VAR range=20 speed=1 END
 BUT_ONLY
 
 
+ACTION_IF (q6mc_ia = 0) THEN BEGIN
 COPY_EXISTING ~sppr306.spl~ ~override~
   LPF ALTER_EFFECT INT_VAR match_opcode=30 parameter2=1 END
   LPF ALTER_EFFECT INT_VAR match_opcode=84 parameter2=1 END
 BUT_ONLY
+END
 
+ACTION_IF (q6mc_ia = 0) THEN BEGIN
 COPY_EXISTING ~sppr407.spl~ ~override~
   LPF ALTER_EFFECT INT_VAR match_opcode=29 parameter2=1 END
 BUT_ONLY
+END
 
 COPY_EXISTING ~sppr210.spl~ ~override~
+  PATCH_IF (q6mc_ia = 0) BEGIN
   LPF ALTER_EFFECT INT_VAR match_opcode=30 parameter2=0 END
   LPF ALTER_EFFECT INT_VAR match_opcode=28 parameter2=0 END
   LPF ALTER_EFFECT INT_VAR match_opcode=84 parameter2=0 END
   LPF ALTER_EFFECT INT_VAR match_opcode=85 parameter2=0 END
+  END
   LPF ADD_SPELL_EFFECT INT_VAR opcode=146 target=2 timing=1 parameter2=1 STR_VAR resource=~q6mc210~ END
 BUT_ONLY
 
@@ -76,24 +97,29 @@ COPY_EXISTING ~spwi517.spl~ ~override~
   LPF ALTER_EFFECT INT_VAR match_opcode=27 parameter2=1 END
 BUT_ONLY
 
+ACTION_IF (q6mc_ia = 0) THEN BEGIN
 COPY_EXISTING ~spwi512.spl~ ~override~
   LPF ALTER_EFFECT INT_VAR match_opcode=29 parameter2=1 END
 BUT_ONLY
+END
 
 COPY_EXISTING ~spwi606.spl~ ~override~
   LPF ALTER_EFFECT INT_VAR match_opcode=31 parameter2=1 END
 BUT_ONLY
 
 COPY_EXISTING ~SPWI702.spl~ ~override~
+  PATCH_IF (q6mc_ia = 0) BEGIN
   LPF ALTER_EFFECT INT_VAR match_opcode=28 parameter2=0 END
   LPF ALTER_EFFECT INT_VAR match_opcode=29 parameter2=0 END
   LPF ALTER_EFFECT INT_VAR match_opcode=30 parameter2=0 END
   LPF ALTER_EFFECT INT_VAR match_opcode=84 parameter2=0 END
   LPF ALTER_EFFECT INT_VAR match_opcode=85 parameter2=0 END
+  END
   LPF ADD_SPELL_EFFECT INT_VAR opcode=146 target=2 timing=1 parameter2=1 STR_VAR resource=~q6mc702~ END
 BUT_ONLY
 
 COPY_EXISTING ~SPWI803.spl~ ~override~
+  PATCH_IF (q6mc_ia = 0) BEGIN
   LPF ALTER_EFFECT INT_VAR match_opcode=27 parameter2=0 END
   LPF ALTER_EFFECT INT_VAR match_opcode=28 parameter2=0 END
   LPF ALTER_EFFECT INT_VAR match_opcode=29 parameter2=0 END
@@ -101,6 +127,7 @@ COPY_EXISTING ~SPWI803.spl~ ~override~
   LPF ALTER_EFFECT INT_VAR match_opcode=31 parameter2=0 END
   LPF ALTER_EFFECT INT_VAR match_opcode=84 parameter2=0 END
   LPF ALTER_EFFECT INT_VAR match_opcode=85 parameter2=0 END
+  END
   LPF ADD_SPELL_EFFECT INT_VAR opcode=146 target=2 timing=1 parameter2=1 STR_VAR resource=~q6mc803~ END
 BUT_ONLY
 
