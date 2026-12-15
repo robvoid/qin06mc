@@ -103,6 +103,25 @@ COPY_EXISTING ~spwi512.spl~ ~override~
 BUT_ONLY
 END
 
+/* gsCombatStats compatibility --------------------------------------------
+   gsCombatStats's component 2 is the damage-balance tweak (one of the three
+   caps 300/400/500, logged as components 2/3/4). With any of them installed
+   Harm is handled by that mod, so leave SPPR608 untouched. */
+ACTION_IF (MOD_IS_INSTALLED ~gsCombatStats/gsCombatStats.tp2~ ~2~
+        OR MOD_IS_INSTALLED ~gsCombatStats/gsCombatStats.tp2~ ~3~
+        OR MOD_IS_INSTALLED ~gsCombatStats/gsCombatStats.tp2~ ~4~) THEN BEGIN
+  OUTER_SET q6mc_gsc = 1
+END ELSE BEGIN
+  OUTER_SET q6mc_gsc = 0
+END
+
+
+ACTION_IF (q6mc_gsc = 0) THEN BEGIN
+COPY_EXISTING ~sppr608.spl~ ~override~
+  LPF ALTER_EFFECT INT_VAR match_opcode=111 STR_VAR resource=~q6mcharm~ END
+BUT_ONLY
+END
+
 COPY_EXISTING ~spwi606.spl~ ~override~
   LPF ALTER_EFFECT INT_VAR match_opcode=31 parameter2=1 END
 BUT_ONLY
@@ -129,11 +148,6 @@ COPY_EXISTING ~SPWI803.spl~ ~override~
   LPF ALTER_EFFECT INT_VAR match_opcode=85 parameter2=0 END
   END
   LPF ADD_SPELL_EFFECT INT_VAR opcode=146 target=2 timing=1 parameter2=1 STR_VAR resource=~q6mc803~ END
-BUT_ONLY
-
-
-COPY_EXISTING ~sppr608.spl~ ~override~
-  LPF ALTER_EFFECT INT_VAR match_opcode=111 STR_VAR resource=~q6mcharm~ END
 BUT_ONLY
 
 
